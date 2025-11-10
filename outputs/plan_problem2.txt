@@ -1,0 +1,15 @@
+planner: STRIPS
+cost: 12
+
+load-truck(p1,t1,la1)
+drive-truck(t1,la1,la2,ca)
+unload-truck(p1,t1,la2)
+load-truck(p2,t1,la2)
+drive-truck(t1,la2,la1,ca)
+unload-truck(p2,t1,la1)
+load-airplane(p1,a1,la2)
+fly-airplane(a1,la2,lb1)
+unload-airplane(p1,a1,lb1)
+load-truck(p1,t2,lb1)
+drive-truck(t2,lb1,lb2,cb)
+unload-truck(p1,t2,lb2)

@@ -1,0 +1,6 @@
+planner: STRIPS
+cost: 3
+
+load-truck(p1,t1,l1)
+drive-truck(t1,l1,l2,c1)
+unload-truck(p1,t1,l2)
